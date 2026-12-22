@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MemeKit Root",
+    "description": "内置完整运行时的 Android Root 工具插件：注册 memekit-root 技能与 memekit_run 工具，自带上游程序、adb/fastboot 与 5 个 Root 管理器，不依赖外部文件夹。",
+    "detail": "docs/DETAIL.md"
+  }
+}

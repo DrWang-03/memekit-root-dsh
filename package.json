@@ -1,0 +1,28 @@
+{
+  "name": "memekit-root-dsh",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MemeKit For Agent (Android Root toolkit) as a self-contained DeepSeek Harness plugin: registers the memekit-root skill and the memekit_run tool, and bundles the Python runtime, adb/fastboot and root manager APKs so it works without any external folder.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "runtime",
+    "vendor"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "platforms": ["win32"]
+    }
+  }
+}

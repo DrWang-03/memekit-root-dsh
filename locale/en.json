@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MemeKit Root",
+    "description": "Bundled Android Root toolkit: registers the memekit-root skill and the memekit_run tool, with the MemeKit runtime, adb/fastboot and root managers included.",
+    "detail": "docs/DETAIL.md"
+  }
+}

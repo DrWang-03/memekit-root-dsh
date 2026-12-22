@@ -1,0 +1,13 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Node / tooling
+node_modules/
+
+# Logs and editor junk
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
