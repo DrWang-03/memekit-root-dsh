@@ -19,11 +19,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/USER/memekit-root-dsh.git"
+    "url": "https://github.com/DrWang-03/memekit-root-dsh.git"
   },
-  "homepage": "https://github.com/USER/memekit-root-dsh#readme",
+  "homepage": "https://github.com/DrWang-03/memekit-root-dsh#readme",
   "bugs": {
-    "url": "https://github.com/USER/memekit-root-dsh/issues"
+    "url": "https://github.com/DrWang-03/memekit-root-dsh/issues"
   },
   "exports": {
     ".": "./index.js",
